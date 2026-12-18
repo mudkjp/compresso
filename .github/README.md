@@ -17,3 +17,4 @@ Compress Minecraft screenshots into smaller PNG, WebP, JPEG, JPEG XL &amp; AVIF 
 - 26.1.x (Fabric, NeoForge)
 - 26.2 (Fabric, NeoForge)
 - 26.3 (Fabric, NeoForge)
+- 26.4.x (Fabric, NeoForge)

@@ -2,7 +2,7 @@ import me.modmuss50.mpp.ReleaseType
 import org.gradle.api.tasks.bundling.AbstractArchiveTask
 
 plugins {
-    id("dev.architectury.loom") version "1.17.491"
+    id("dev.architectury.loom") version "1.17.495"
     id("me.modmuss50.mod-publish-plugin") version "2.0.0"
 }
 
@@ -96,7 +96,7 @@ java {
 tasks.processResources {
     val properties = mapOf(
         "version" to project.version,
-        "loader_version" to "0.18.4",
+        "loader_version" to (findProperty("deps.fabric_loader_min") ?: "0.18.4"),
         "jdk_version" to javaVersion,
         "minecraft_dependency" to minecraftDependency,
         "neoforge_dependency" to (findProperty("deps.neoforge_dependency") ?: "[0,)"),
